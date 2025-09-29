@@ -1,0 +1,29 @@
+{
+  "_comment" : "Sample instance configuration, public. Do not put anything private here -- it will be accessible using the API!",
+
+  "display" : {
+    "name" : "Sake Test",
+    "description" : "Development instance, fully experimental",
+    "tagline" : "yes",
+    "logo" : "http://invalid.invalid/none",
+    "accent_colors" : [ "#9080cf" ]
+  },
+
+  "meta" : {
+    "name" : "saketest",
+
+    "_fqdn_comment": "It is a good idea to put the FQDNs for both frontend and backend if they are different. Or not",
+    "fqdn" : ["localhost"],
+
+    "abuse" : "",
+    "tos" : null,
+    "rules" : "https://youtu.be/dQw4w9WgXcQ",
+    "flags" : {
+      "a": false
+    },
+    "tags" : [
+      "meta", "official", "experimental"
+    ],
+    "attest" : null
+  }
+}

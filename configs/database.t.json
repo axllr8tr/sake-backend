@@ -1,0 +1,4 @@
+{
+  "_comment": "Replace values with needed ones and copy to ./database.json. Make sure to not leak it!",
+  "meta": "postgresql://user:password@host:5432/dbname"
+}
